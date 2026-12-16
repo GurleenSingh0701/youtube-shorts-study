@@ -1,0 +1,7 @@
+test,pct_change_per_10pts,ci_low_pct,ci_high_pct,p_value,channel_months,channels
+Main result (rebuilt in pandas),-0.4,-4.5,4.0,0.871,1328,34
+Without top 1% viral videos,-0.1,-4.4,4.4,0.964,1320,34
+Without live streams / premieres,-1.2,-5.4,3.2,0.591,1246,34
+Months with 3+ long videos,0.8,-3.1,4.9,0.7,1238,34
+Large channels only,-1.5,-9.2,6.8,0.711,427,8
+Small and mid channels only,-0.2,-5.2,5.1,0.934,901,26

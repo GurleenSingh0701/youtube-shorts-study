@@ -1,0 +1,10 @@
+shorts_group,size_group,channels
+high,large,5
+high,mid,6
+high,small,5
+low,large,1
+low,mid,2
+low,small,2
+medium,large,2
+medium,mid,6
+medium,small,5

@@ -1,0 +1,4 @@
+method,accuracy,macro_f1
+Keyword rules,0.76,0.615
+"LLM, title + description",0.83,0.754
+"LLM, title only",0.82,0.731

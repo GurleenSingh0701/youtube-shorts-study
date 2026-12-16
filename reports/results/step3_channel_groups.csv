@@ -1,0 +1,4 @@
+shorts_group,channels,median,mann_whitney_p_low_vs_high
+low,5,0.113,0.179
+medium,13,0.077,0.179
+high,16,0.033,0.179

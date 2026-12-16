@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.ipynb_checkpoints/
+.vscode/
+
+# Virtual environments
+.venv
+
+# environments
+.env
+
+# Raw API data (YouTube's terms: publish only aggregated results)
+data/raw/
+data/clean/*.parquet
+
+# Old files no longer used
+data/youtube.duckdb
