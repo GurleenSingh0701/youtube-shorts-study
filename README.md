@@ -193,4 +193,4 @@ Python · pandas · DuckDB SQL · statsmodels · SciPy · scikit-learn · matplo
 ## Author
 
 **Gurleen Singh Bhatia**, M.Sc. Data Science, Chandigarh University (2026)
-[LinkedIn](https://www.linkedin.com/in/your-profile) · [Portfolio](https://your-portfolio-link) · [Email](mailto:your-email)
+[LinkedIn](https://www.linkedin.com/in/gurleen-singh-bhatia) · [Portfolio](https://gurleensingh1608-ai.lovable.app/) · [Email](mailto:gurleensingh1608@gmail.com)
